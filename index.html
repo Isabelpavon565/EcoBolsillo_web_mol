@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoBolsillo — Control y Ahorro Personal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor-nav">
+      <div class="logo">EcoBolsillo</div>
+      <nav class="menu-navegacion" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#beneficios">Beneficios</a>
+        <a href="#simulador">Simulador</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+
+    <section id="inicio" class="hero">
+      <h1>Organiza tus gastos y haz crecer tu ahorro</h1>
+      <p class="descripcion-principal">
+        Una página web sencilla para conocer cómo ordenar tus ingresos, controlar tus gastos
+        diarios y proyectar tus metas de ahorro mes a mes.
+      </p>
+      <a href="#simulador" class="btn-principal">Ir al simulador</a>
+    </section>
+  </header>
+
+  <main>
+    <!-- Sección 1: Beneficios -->
+    <section id="beneficios" class="seccion">
+      <h2>¿Qué ofrece EcoBolsillo?</h2>
+      <p class="subtitulo-seccion">Tres ideas clave para mantener tu economía ordenada.</p>
+
+      <div class="grid-beneficios">
+        <article class="tarjeta">
+          <img src="img/control_diario.jpg" alt="Control de gastos diarios" />
+          <h3>Control diario</h3>
+          <p>Ten presente tus gastos cotidianos como transporte, comida o servicios básicos.</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/metas_ahorro.jpg" alt="Metas de ahorro mensual y anual" />
+          <h3>Metas claras</h3>
+          <p>Define un porcentaje de ahorro y calcula cuánto puedes reunir a lo largo del año.</p>
+        </article>
+
+        <article class="tarjeta">
+          <img src="img/interfaz_sencilla.jpg" alt="Interfaz sencilla y directa" />
+          <h3>Fácil de usar</h3>
+          <p>Pensado para que cualquiera pueda revisar sus números sin complicaciones.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Sección 2: Simulador interactivo en JavaScript -->
+    <section id="simulador" class="seccion seccion-destacada">
+      <h2>Simulador de Ahorro</h2>
+      <p class="subtitulo-seccion">
+        Ingresa tu ingreso mensual y el porcentaje que deseas ahorrar.
+      </p>
+
+      <div class="caja-formulario">
+        <label for="ingresoMensual">Ingreso mensual ($):</label>
+        <input type="number" id="ingresoMensual" placeholder="Ej. 500" min="1" step="any" />
+
+        <label for="porcentajeAhorro">Porcentaje de ahorro (%):</label>
+        <input type="number" id="porcentajeAhorro" placeholder="Ej. 15" min="1" max="100" />
+
+        <div class="grupo-botones">
+          <button type="button" id="btnCalcular" class="btn-principal">Calcular ahorro</button>
+          <button type="button" id="btnLimpiar" class="btn-secundario">Limpiar</button>
+        </div>
+
+        <p id="resultadoAhorro" class="texto-resultado" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Sección 3: Formulario de contacto -->
+    <section id="contacto" class="seccion">
+      <h2>Contacto y Novedades</h2>
+      <p class="subtitulo-seccion">Déjanos tus datos si deseas recibir información.</p>
+
+      <form id="formContacto" class="caja-formulario" novalidate>
+        <label for="nombreUsuario">Nombre completo:</label>
+        <input type="text" id="nombreUsuario" placeholder="Tu nombre" />
+
+        <label for="correoUsuario">Correo electrónico:</label>
+        <input type="email" id="correoUsuario" placeholder="correo@ejemplo.com" />
+
+        <button type="submit" class="btn-principal">Enviar</button>
+        <p id="mensajeFormulario" class="texto-resultado" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Proyecto académico: EcoBolsillo — Programación Web (Nivel 3 TSDS)</p>
+    <p>Integrantes: Yadira Cabezas, Mayeli Castillo, Diana Pavón, Yulenia Valencia</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
